@@ -41,6 +41,7 @@ FedBABU-AKD is a personalized federated learning method for skin lesion classifi
 │   ├── ablation-study-effect-of-head-warm-up.ipynb  # Ablation of the head warm-up stage
 │   ├── mia_audit_fedbn_akd.ipynb              # Membership-inference audit, FedBN backbone
 │   └── mia_audit_fedavg_akd.ipynb             # Membership-inference audit, FedAvg backbone
+│   ├── Benchmark_body_models.ipynb            # Backbone benchmark: EfficientNet-B0, MobileNet-V2, ResNet-18
 │
 └── Results_Experiments/
     ├── fedbn_akd/                    # FedBABU-AKD on HAM10000 (FedBN), including the MIA audit
@@ -59,6 +60,7 @@ FedBABU-AKD is a personalized federated learning method for skin lesion classifi
 
 | Paper section / table | Notebook(s) |
 |---|---|
+| §4.5, Table 3: backbone selection | `Benchmark_body_models.ipynb` |
 | §5.2, Table 5: head warm-up ablation | `ablation-study-effect-of-head-warm-up.ipynb` |
 | §5.3, Table 10: ISIC 2019 under FedAvg | `Fedbabuakd_bn_isic.ipynb`, `Fedbabu_baseline_isic19.ipynb` |
 | §5.4, Tables 6–7, Figs. 2–3: HAM10000 under FedBN | `fedbn_akd_ham10000.ipynb`, `fedbn_fedbabu_ham10000.ipynb` |
