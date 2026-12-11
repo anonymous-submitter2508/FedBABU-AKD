@@ -1,0 +1,7 @@
+attacker,alpha,auc,advantage,tpr_at_1pct_fpr,acc_nonmembers
+server_globalhead,0.1,0.485,0.016,0.01,0.106
+server_globalhead,0.3,0.486,0.016,0.007,0.067
+server_globalhead,0.5,0.501,0.024,0.014,0.115
+server_probe,0.1,0.567,0.118,0.018,0.827
+server_probe,0.3,0.565,0.124,0.017,0.826
+server_probe,0.5,0.58,0.149,0.021,0.83

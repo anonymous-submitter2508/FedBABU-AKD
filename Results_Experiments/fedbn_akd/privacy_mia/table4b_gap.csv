@@ -1,0 +1,7 @@
+attacker,alpha,acc_members,acc_nonmembers,loss_members,loss_nonmembers
+insider,0.1,0.969,0.797,0.272,0.738
+insider,0.3,0.977,0.811,0.27,0.708
+insider,0.5,0.958,0.787,0.294,0.796
+server_probe,0.1,0.891,0.764,0.37,1.03
+server_probe,0.3,0.897,0.774,0.363,1.003
+server_probe,0.5,0.913,0.776,0.285,0.961
